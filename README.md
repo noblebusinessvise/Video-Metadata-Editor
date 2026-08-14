@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[vidmetediz.wonderchain.fun](https://vidmetediz.kolmods.com/)** |
+| **Direct link** | **[vidmetediz.kolmods.com](https://vidmetediz.kolmods.com/)** |
 | **Full URL** | `https://vidmetediz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[vidmetediz.wonderchain.fun](https://vidmetediz.kolmods.com/)** in your browser
+1. Open **[vidmetediz.kolmods.com](https://vidmetediz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
